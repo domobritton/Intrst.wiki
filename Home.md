@@ -4,4 +4,4 @@ Welcome to the Pinterest wiki!
 
 * [MVP list](mvp)
 * [Schema](schema)
-* [Sample State](state)
+* [Sample State](sample_state)
