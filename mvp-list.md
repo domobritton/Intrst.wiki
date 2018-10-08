@@ -21,6 +21,6 @@ Intrst, a Pinterest clone, is a lifestyle application that allows users to pin i
 * Users can view individual boards and delete
 
 ## 6. Follow Users (10/18/2018, 1 day)
-* Users can follow other users (setup initially with seed data)
+* Users can follow other users (mock users setup with seed data)
 
 ## 7. Production README (10/19/2018, 0.5 days)
