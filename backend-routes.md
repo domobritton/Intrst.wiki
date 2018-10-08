@@ -1,0 +1,13 @@
+## `users`
+* `GET /api/users` - returns the user information of displayed boards and user connections
+* `POST /api/users` - sign up
+## `session`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+## `pins`
+* `POST /api/pins` - creates a pin
+* `DELETE /api/pins/:id` - remove a pin
+## `board`
+* `GET /api/boards` - returns relevant boards (filtered by data/params)
+* `POST /api/boards` - creates a board
+* `DELETE /api/boards/:board_id` - delete a board
