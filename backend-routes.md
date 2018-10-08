@@ -7,7 +7,7 @@
 ## `pins`
 * `POST /api/pins` - creates a pin
 * `DELETE /api/pins/:id` - remove a pin
-## `board`
+## `boards`
 * `GET /api/boards` - returns relevant boards (filtered by data/params)
 * `POST /api/boards` - creates a board
 * `DELETE /api/boards/:board_id` - delete a board
