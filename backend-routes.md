@@ -10,4 +10,5 @@
 ## `boards`
 * `GET /api/boards` - returns relevant boards (filtered by data/params)
 * `POST /api/boards` - creates a board
+* `PATCH /api/boards/:board_id` - update a board
 * `DELETE /api/boards/:board_id` - delete a board
