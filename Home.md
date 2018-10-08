@@ -2,6 +2,8 @@ Welcome to the Intrst wiki!
 
 # Intrst Design Documents
 
+[Intrst Live](www.intrst.com)
+
 * [MVP list](mvp-list)
 * [Schema](schema)
 * [Sample State](sample-state)
