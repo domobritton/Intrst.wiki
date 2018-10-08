@@ -10,6 +10,8 @@ The following routes, defined in App, will render components between NavBar and 
   * `SessionForm(signup)`
 * `/login`
   * `SessionForm(login)`
+* `/feed`
+  * `GalleryComponent`
 * `/users/:userId`
   * `ProfileComponent`
   * `BoardsComponent`
