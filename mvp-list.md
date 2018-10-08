@@ -8,7 +8,7 @@ Intrst, a Pinterest clone, is a lifestyle application that allows users to pin i
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 
-## 3. Feed (10/14/2018, 2 days)
+## 3. Feed (10/14/2018, 3 days)
 * Users can view an infinite scroll feed with masonry gallery
 * Search-bar will fetch images
 
