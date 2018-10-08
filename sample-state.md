@@ -34,8 +34,7 @@
         userID: 2,
         boardID: 2
       }
-    }
-  },
+    },
     board: {
       1: {
         id: 1,
@@ -48,6 +47,23 @@
       3: {
         id: 3,
         userID: 2
+      }
+    },
+    connections: {
+      1: {
+        id: 1,
+        follower_id: 1,
+        followed_id: 2
+      },
+      2: {
+        id: 2,
+        follower_id: 1,
+        followed_id: 3
+      },
+      3: {
+        id: 3,
+        follower_id: 3,
+        followed_id: 2
       }
     }
   },
