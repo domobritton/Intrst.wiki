@@ -1,6 +1,6 @@
-Welcome to the Pinterest wiki!
+Welcome to the Intrst wiki!
 
-# Pinterest Design Documents
+# Intrst Design Documents
 
 * [MVP list](mvp-list)
 * [Schema](schema)
