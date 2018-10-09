@@ -1,7 +1,7 @@
 ## `users`
 * `GET /api/users` - returns the user information of displayed boards and user connections
 * `POST /api/users` - sign up
-* `PATCH` /api/users/:user_id - update user profile
+* `PATCH /api/users/:user_id` - update user profile
 ## `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
