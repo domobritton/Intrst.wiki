@@ -23,7 +23,6 @@
 | `id` | integer | not null, primary key|
 | `comment` | text |  |
 | `url` | string |  |
-| `image_url` | string | not null |
 | `author_id` | integer | not null, indexed, foreign key|
 | `board_id` | integer | not null, indexed, foreign key|
 | `created_at` | datetime | not null|
@@ -33,6 +32,7 @@
 * `board_id` references `boards`
 * index on `[:board_id, :author_id], unique: true`
 * index on `:author_id, unique: true`
+* `image_url's stored on ActiveStorage AWS S3`
 
 ## `Boards`
 | Column Name | Data Type | Details |
