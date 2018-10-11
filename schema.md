@@ -44,6 +44,7 @@
 | `updated_at` | datetime | not null|
 
 * index on `:author_id, unique: true`
+* index on `:title`
 * `author_id` references `users`
 
 ## `Connections`
